@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:context="http://www.springframework.org/schema/context"
+    xsi:schemaLocation="http://www.springframework.org/schema/beans
+    http://www.springframework.org/schema/beans/spring-beans.xsd
+    http://www.springframework.org/schema/context
+    http://www.springframework.org/schema/context/spring-context.xsd">
+
+    <!-- Enable Annotation Scanning -->
+    <context:component-scan base-package="com.kluniversity"/>
+
+    <!-- Constructor Injection -->
+    <bean id="studentConstructor" class="com.kluniversity.Student">
+        <constructor-arg value="2400032517"/>
+        <constructor-arg value="Ashish Dohare"/>
+        <constructor-arg value="Full Stack Application Development"/>
+        <constructor-arg value="2026"/>
+    </bean>
+
+    <!-- Setter Injection -->
+    <bean id="studentSetter" class="com.kluniversity.Student">
+        <property name="studentId" value="2400032517"/>
+        <property name="name" value="Ashish Dohare"/>
+        <property name="course" value="Full Stack Application Development"/>
+        <property name="year" value="2026"/>
+    </bean>
+
+</beans>
